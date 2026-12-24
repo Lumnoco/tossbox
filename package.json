@@ -1,7 +1,7 @@
 {
   "name": "tossbox",
-  "version": "0.1.0",
-  "description": "A tiny physics engine for one job: throwing boxes into a yard.",
+  "version": "0.2.0",
+  "description": "A tiny physics engine for one job: throwing things into a yard.",
   "type": "module",
   "license": "MIT",
   "author": "Kevan Barsky",
