@@ -1,3 +1,4 @@
+/*! tossbox | MIT License | © 2026 Kevan Barsky | github.com/Lumnoco/tossbox */
 // tossbox: throws boxes into a yard with a flat floor and four walls. They fly, tumble, bounce, slide, and come to rest.
 // Boxes don't hit each other. Units are up to you (metres and seconds work well); y is up and the floor is y = 0.
 

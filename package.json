@@ -5,6 +5,7 @@
   "type": "module",
   "license": "MIT",
   "author": "Kevan Barsky",
+  "repository": "github:Lumnoco/tossbox",
   "exports": { ".": { "types": "./tossbox.d.ts", "default": "./tossbox.js" } },
   "types": "./tossbox.d.ts",
   "files": ["tossbox.js", "tossbox.d.ts"],
