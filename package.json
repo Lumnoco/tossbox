@@ -1,0 +1,17 @@
+{
+  "name": "tossbox",
+  "version": "0.1.0",
+  "description": "A tiny physics engine for one job: throwing boxes into a yard.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Kevan Barsky",
+  "exports": { ".": { "types": "./tossbox.d.ts", "default": "./tossbox.js" } },
+  "types": "./tossbox.d.ts",
+  "files": ["tossbox.js", "tossbox.d.ts"],
+  "sideEffects": false,
+  "scripts": {
+    "test": "node --test 'test/*.test.mjs'",
+    "compare": "node scripts/compare.mjs"
+  },
+  "devDependencies": { "@dimforge/rapier3d-compat": "0.21.0" }
+}
